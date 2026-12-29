@@ -1,0 +1,10 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "mkdir -p dist && cp jadibooti-neon.html dist/"
+  publish = "dist"
+
+[[redirects]]
+  from = "/"
+  to = "/jadibooti-neon.html"
+  status = 200
